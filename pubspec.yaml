@@ -1,0 +1,42 @@
+name: micro_lua_flutter
+description: "Flutter plugin for micro_lua - Run Lua scripts in Flutter apps on all platforms (iOS, Android, macOS, Linux, Windows)."
+version: 0.0.1
+homepage: "https://github.com/yourusername/micro_lua_flutter"
+repository: "https://github.com/yourusername/micro_lua_flutter"
+publish_to: "none" # Remove this line if you wish to publish to pub.dev
+
+environment:
+  sdk: ^3.9.2
+  flutter: '>=3.3.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_web_plugins:
+    sdk: flutter
+  plugin_platform_interface: ^2.1.8
+  # For web platform JS interop
+  js: ^0.7.1
+  ffi: ^2.1.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        ffiPlugin: true
+      ios:
+        ffiPlugin: true
+      linux:
+        ffiPlugin: true
+      macos:
+        ffiPlugin: true
+      windows:
+        ffiPlugin: true
+      web:
+        pluginClass: MicroLuaFlutterWeb
+        fileName: micro_lua_flutter_web.dart
